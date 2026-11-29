@@ -1,10 +1,10 @@
 {
-  "at": "2026-11-29T12:13:17.602Z",
-  "featureId": "web-learn-2026-11-29T12",
+  "at": "2026-11-29T15:19:54.191Z",
+  "featureId": "web-learn-2026-11-29T15",
   "slug": "local-crypto",
   "idea": {
-    "headline": "Update Local Crypto Tracker with Real-Time Data and Interactive Charts",
-    "summary": "To enhance the user experience of local-crypto, integrate real-time cryptocurrency price updates and add interactive charts to visualize trends. Also, implement a feature that allows users to set alerts for specific crypto prices or changes in value.",
+    "headline": "Enhance Local Crypto Tracker with Public Trend Signals",
+    "summary": "By integrating real-time local market data and user feedback, the Local Crypto Tracker can provide more accurate and relevant cryptocurrency price tracking. This improvement will enhance user experience and engagement.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
-      "score": 14260
+      "score": 14298
     },
     {
       "source": "github_search",
       "title": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
-      "score": 11339
+      "score": 11413
     },
     {
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8830
+      "score": 8843
     },
     {
       "source": "github_search",
       "title": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "score": 7985
+      "score": 8402
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 7451
+      "score": 7506
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 4802
+      "score": 4831
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4704
-    },
-    {
-      "source": "github_search",
-      "title": "ProjectLeonida/mandy",
-      "url": "https://github.com/ProjectLeonida/mandy",
-      "score": 3415
-    },
-    {
-      "source": "github_search",
-      "title": "fxceless/victory-fork",
-      "url": "https://github.com/fxceless/victory-fork",
-      "score": 3394
+      "score": 4728
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 3370
+      "score": 3465
+    },
+    {
+      "source": "github_search",
+      "title": "ProjectLeonida/mandy",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "score": 3455
+    },
+    {
+      "source": "github_search",
+      "title": "fxceless/victory-fork",
+      "url": "https://github.com/fxceless/victory-fork",
+      "score": 3396
     },
     {
       "source": "github_search",
       "title": "RMvdesi/obsidian-prism",
       "url": "https://github.com/RMvdesi/obsidian-prism",
-      "score": 3277
+      "score": 3303
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 3211
+      "score": 3283
     }
   ]
 }
