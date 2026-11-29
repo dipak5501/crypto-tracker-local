@@ -4913,3 +4913,21 @@ Signals:
 - xcl-dev/xcl
 - 4lwayz/portwatch-vi
 - trustno1-coder/VIctory-NVIDIA
+
+## 2026-11-29 — web-learn-2026-11-29T02
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+Utilizing public trend signals can significantly improve the accuracy and relevance of cryptocurrency price tracking in Local Crypto Tracker. By integrating real-time data from various sources, users will gain a more comprehensive view of local crypto trends.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- Marvisak/VIctory
+- erkamyaman/rust-anything
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- trustno1-coder/VIctory-NVIDIA
