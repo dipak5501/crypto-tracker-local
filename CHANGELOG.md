@@ -5093,3 +5093,21 @@ Signals:
 - xcl-dev/xcl
 - 4lwayz/portwatch-vi
 - EL4CTEO/fast-anything
+
+## 2026-11-30 — web-learn-2026-11-30T09
+
+Update Local Crypto Tracker with Real-Time Data
+
+Enhance the user experience of local-crypto by integrating real-time cryptocurrency price updates and visualizing trends more effectively. Implement a notification system for significant market movements relevant to users' locations.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- Marvisak/VIctory
+- trustno1-coder/VIctory-NVIDIA
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- EL4CTEO/fast-anything
