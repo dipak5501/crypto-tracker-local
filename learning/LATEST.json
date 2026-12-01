@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-01T20:12:06.857Z",
-  "featureId": "web-learn-2026-12-01T20",
+  "at": "2026-12-01T23:18:39.652Z",
+  "featureId": "web-learn-2026-12-01T23",
   "slug": "local-crypto",
   "idea": {
-    "headline": "Local Crypto Tracker Enhancements",
-    "summary": "To improve the Local Crypto Tracker, focus on integrating real-time data updates from reliable sources, adding a feature for users to set custom alerts based on price changes, and implementing a user-friendly interface with clear visualizations of trends.",
+    "headline": "Update Local Crypto Tracker with Public Trend Signals",
+    "summary": "By integrating public trend signals, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their local area. This will enhance user experience and reliability of the app.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8955
+      "score": 8958
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8055
+      "score": 8071
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5301
+      "score": 5313
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4929
+      "score": 4935
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 4532
+      "score": 4576
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 4499
+      "score": 4521
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4461
+      "score": 4472
     },
     {
       "source": "github_search",
       "title": "ProjectLeonida/mandy",
       "url": "https://github.com/ProjectLeonida/mandy",
-      "score": 4232
+      "score": 4400
     },
     {
       "source": "github_search",
       "title": "QuixiAI/nvdriver",
       "url": "https://github.com/QuixiAI/nvdriver",
-      "score": 3654
+      "score": 3992
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 3542
+      "score": 3629
     },
     {
       "source": "github_search",
       "title": "DeadInternetStudios/100x-engineer-skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "score": 3208
+      "score": 3258
     },
     {
       "source": "github_search",
       "title": "iamajmeena/neonclipping",
       "url": "https://github.com/iamajmeena/neonclipping",
-      "score": 3188
+      "score": 3190
     }
   ]
 }

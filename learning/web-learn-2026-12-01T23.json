@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-01T23:18:39.652Z",
+  "featureId": "web-learn-2026-12-01T23",
+  "slug": "local-crypto",
+  "idea": {
+    "headline": "Update Local Crypto Tracker with Public Trend Signals",
+    "summary": "By integrating public trend signals, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their local area. This will enhance user experience and reliability of the app.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "xcl-dev/xcl",
+      "url": "https://github.com/xcl-dev/xcl",
+      "score": 8958
+    },
+    {
+      "source": "github_search",
+      "title": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "score": 8071
+    },
+    {
+      "source": "github_search",
+      "title": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "score": 5313
+    },
+    {
+      "source": "github_search",
+      "title": "AFK-surf/xnulinux",
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "score": 4935
+    },
+    {
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 4576
+    },
+    {
+      "source": "github_search",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 4521
+    },
+    {
+      "source": "github_search",
+      "title": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 4472
+    },
+    {
+      "source": "github_search",
+      "title": "ProjectLeonida/mandy",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "score": 4400
+    },
+    {
+      "source": "github_search",
+      "title": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "score": 3992
+    },
+    {
+      "source": "github_search",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 3629
+    },
+    {
+      "source": "github_search",
+      "title": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "score": 3258
+    },
+    {
+      "source": "github_search",
+      "title": "iamajmeena/neonclipping",
+      "url": "https://github.com/iamajmeena/neonclipping",
+      "score": 3190
+    }
+  ]
+}
