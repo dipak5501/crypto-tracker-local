@@ -5291,3 +5291,21 @@ Signals:
 - xcl-dev/xcl
 - 4lwayz/portwatch-vi
 - EL4CTEO/fast-anything
+
+## 2026-12-01 — web-learn-2026-12-01T20
+
+Local Crypto Tracker Enhancements
+
+To improve the Local Crypto Tracker, focus on integrating real-time data updates from reliable sources, adding a feature for users to set custom alerts based on price changes, and implementing a user-friendly interface with clear visualizations of trends.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- EL4CTEO/fast-anything
+- AFK-surf/xnulinux
+- alesha-pro/llm.asm

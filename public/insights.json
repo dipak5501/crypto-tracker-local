@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-01T17:05:15.161Z",
+  "updatedAt": "2026-12-01T20:12:06.857Z",
   "app": "Local Crypto Tracker",
   "headline": "Local Crypto Tracker Enhancements",
-  "summary": "To improve the Local Crypto Tracker, focus on integrating real-time data updates, adding local market analysis tools, and enhancing user interface design for better usability.",
+  "summary": "To improve the Local Crypto Tracker, focus on integrating real-time data updates from reliable sources, adding a feature for users to set custom alerts based on price changes, and implementing a user-friendly interface with clear visualizations of trends.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -11,39 +11,39 @@
   "signals": [
     {
       "source": "github_search",
-      "title": "Marvisak/VIctory",
-      "url": "https://github.com/Marvisak/VIctory",
-      "score": 14666
-    },
-    {
-      "source": "github_search",
-      "title": "trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "score": 11368
-    },
-    {
-      "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8956
+      "score": 8955
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8038
+      "score": 8055
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5273
+      "score": 5301
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4923
+      "score": 4929
+    },
+    {
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 4532
+    },
+    {
+      "source": "github_search",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 4499
     }
   ]
 }
