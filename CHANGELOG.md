@@ -5327,3 +5327,21 @@ Signals:
 - EL4CTEO/fast-anything
 - AFK-surf/xnulinux
 - alesha-pro/llm.asm
+
+## 2026-12-02 — web-learn-2026-12-02T02
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+Utilize real-time data from public repositories to improve the accuracy and relevance of cryptocurrency price tracking in Local Crypto Tracker. This will help users make more informed decisions based on local market trends.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- EL4CTEO/fast-anything
+- AFK-surf/xnulinux
+- alesha-pro/llm.asm
