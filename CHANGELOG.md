@@ -5435,3 +5435,21 @@ Signals:
 - EL4CTEO/fast-anything
 - QuixiAI/nvdriver
 - ProjectLeonida/mandy
+
+## 2026-12-02 — web-learn-2026-12-02T22
+
+Local Crypto Tracker Upgrade
+
+By integrating real-time trend signals, Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their area. This will enhance user experience and satisfaction.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- QuixiAI/nvdriver
+- EL4CTEO/fast-anything
+- ProjectLeonida/mandy
