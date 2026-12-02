@@ -5381,3 +5381,21 @@ Signals:
 - EL4CTEO/fast-anything
 - AFK-surf/xnulinux
 - nexu-io/opengame
+
+## 2026-12-02 — web-learn-2026-12-02T11
+
+Enhance Local Crypto Tracker with Real-Time Data and User Feedback
+
+By integrating real-time cryptocurrency price updates from public APIs and incorporating user feedback mechanisms, the Local Crypto Tracker can provide more accurate and relevant information to its users. This will improve the app's usability and engagement.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- EL4CTEO/fast-anything
+- AFK-surf/xnulinux
+- QuixiAI/nvdriver
