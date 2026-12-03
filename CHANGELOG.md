@@ -5525,3 +5525,21 @@ Signals:
 - QuixiAI/nvdriver
 - EL4CTEO/fast-anything
 - AFK-surf/xnulinux
+
+## 2026-12-03 — web-learn-2026-12-03T14
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+By integrating public trend signals from repositories like xcl-dev/xcl and 4lwayz/portwatch-vi, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their area.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- QuixiAI/nvdriver
+- EL4CTEO/fast-anything
+- alesha-pro/llm.asm
