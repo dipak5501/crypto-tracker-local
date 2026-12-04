@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Update Local Crypto Tracker with Modern Security and Performance Features
+**Latest:** Secure Your Local Crypto Tracker
 
-To enhance user trust and security, update Local Crypto Tracker to use post-quantum cryptographic methods for data protection. Optimize performance by leveraging open-weight models for faster price updates. Ensure compatibility and safety in HTTPS connections.
+With the rise of HTTPS connections being prioritized by browsers, it's crucial to ensure that your local-crypto app uses secure protocols. Additionally, as AI technologies advance, consider integrating them for more accurate predictions and user insights. Lastly, enhancing data privacy measures can help protect users' sensitive information related to their crypto assets.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
