@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Crypto Tracker with Public Trend Signals
 
-By integrating public trend signals from repositories like 4lwayz/portwatch-vi and EL4CTEO/fast-anything, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price tracking for users in their local area.
+By integrating public trend signals, the Local Crypto Tracker can provide more accurate and relevant cryptocurrency price predictions for users in their local area, enhancing user experience and utility.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
