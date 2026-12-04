@@ -5615,3 +5615,21 @@ Signals:
 - EL4CTEO/fast-anything
 - alesha-pro/llm.asm
 - wrong-nebula/forma
+
+## 2026-12-04 — web-learn-2026-12-04T05
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+By integrating public trend signals from repositories like 4lwayz/portwatch-vi and EL4CTEO/fast-anything, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price tracking for users in their local area.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- 4lwayz/portwatch-vi
+- nvdriver/nvdriver
+- EL4CTEO/fast-anything
+- wrong-nebula/forma
+- alesha-pro/llm.asm

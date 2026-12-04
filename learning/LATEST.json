@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-04T02:29:37.662Z",
-  "featureId": "web-learn-2026-12-04T02",
+  "at": "2026-12-04T05:36:28.638Z",
+  "featureId": "web-learn-2026-12-04T05",
   "slug": "local-crypto",
   "idea": {
     "headline": "Enhance Local Crypto Tracker with Public Trend Signals",
-    "summary": "By integrating public trend signals, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their local area. This will enhance user experience and trust in the app.",
+    "summary": "By integrating public trend signals from repositories like 4lwayz/portwatch-vi and EL4CTEO/fast-anything, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price tracking for users in their local area.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8364
+      "score": 8374
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 6352
+      "score": 6395
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5893
-    },
-    {
-      "source": "github_search",
-      "title": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 5567
+      "score": 6012
     },
     {
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 5340
+      "score": 5757
+    },
+    {
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5605
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5229
+      "score": 5278
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4746
+      "score": 4773
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4391
+      "score": 4412
     },
     {
       "source": "github_search",
       "title": "DeadInternetStudios/100x-engineer-skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "score": 4015
+      "score": 4057
     },
     {
       "source": "github_search",
       "title": "readmet3xt-lab/foxhound",
       "url": "https://github.com/readmet3xt-lab/foxhound",
-      "score": 3413
+      "score": 3421
     },
     {
       "source": "github_search",
       "title": "xikhar/papercraft",
       "url": "https://github.com/xikhar/papercraft",
-      "score": 2779
+      "score": 2805
     },
     {
       "source": "github_search",
       "title": "qianyiai/KuroCat",
       "url": "https://github.com/qianyiai/KuroCat",
-      "score": 2650
+      "score": 2659
     }
   ]
 }
