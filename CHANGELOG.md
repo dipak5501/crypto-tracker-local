@@ -5705,3 +5705,21 @@ Signals:
 - US banks are sharing Social Security numbers with advertising giants Reddit, X
 - Richest 0.01% of Americans now hold their largest share of wealth in US history
 - Avoiding embarrassment is getting expensive
+
+## 2026-12-04 — web-learn-2026-12-04T21
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+By integrating public trend signals, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their area. This will enhance user experience and ensure they stay informed about market movements.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- 4lwayz/portwatch-vi
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- EL4CTEO/fast-anything
+- alesha-pro/llm.asm

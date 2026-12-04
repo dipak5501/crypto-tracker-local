@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04T18:04:29.183Z",
+  "updatedAt": "2026-12-04T21:10:02.120Z",
   "app": "Local Crypto Tracker",
-  "headline": "Secure Your Local Crypto Tracker",
-  "summary": "With the rise of HTTPS connections being prioritized by browsers, it's crucial to ensure that your local-crypto app uses secure protocols. Additionally, as AI technologies advance, consider integrating them for more accurate predictions and user insights. Lastly, enhancing data privacy measures can help protect users' sensitive information related to their crypto assets.",
+  "headline": "Enhance Local Crypto Tracker with Public Trend Signals",
+  "summary": "By integrating public trend signals, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their area. This will enhance user experience and ensure they stay informed about market movements.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -10,40 +10,40 @@
   ],
   "signals": [
     {
-      "source": "hackernews",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "score": 447
+      "source": "github_search",
+      "title": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "score": 8442
     },
     {
-      "source": "hackernews",
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "score": 411
+      "source": "github_search",
+      "title": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "score": 7512
     },
     {
-      "source": "hackernews",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "score": 404
+      "source": "github_search",
+      "title": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "score": 6630
     },
     {
-      "source": "hackernews",
-      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
-      "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-      "score": 363
+      "source": "github_search",
+      "title": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "score": 6430
     },
     {
-      "source": "hackernews",
-      "title": "Avoiding embarrassment is getting expensive",
-      "url": "https://tornikeo.com/avoiding-embarrassment/",
-      "score": 341
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5814
     },
     {
-      "source": "hackernews",
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "score": 297
+      "source": "github_search",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5447
     }
   ]
 }
