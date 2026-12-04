@@ -5669,3 +5669,21 @@ Signals:
 - nvdriver/nvdriver
 - EL4CTEO/fast-anything
 - alesha-pro/llm.asm
+
+## 2026-12-04 — web-learn-2026-12-04T14
+
+Update Local Crypto Tracker with Modern Security and Performance Features
+
+To enhance user trust and security, update Local Crypto Tracker to use post-quantum cryptographic methods for data protection. Optimize performance by leveraging open-weight models for faster price updates. Ensure compatibility and safety in HTTPS connections.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- Rex is now available to everyone
+- Cloudflare will be fully post-quantum in 2027
+- Qwen4-35B-A3B
+- How far behind are open-weight models?
+- I quit big tech to build with AI
