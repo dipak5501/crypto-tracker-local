@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-05T06:31:02.973Z",
+  "updatedAt": "2026-12-05T09:38:27.148Z",
   "app": "Local Crypto Tracker",
-  "headline": "Local Crypto Tracker Improvements",
-  "summary": "To enhance the Local Crypto Tracker, focus on integrating real-time data updates, adding local-specific cryptocurrency options, and improving user interface for better navigation.",
+  "headline": "Local Crypto Tracker Enhancements",
+  "summary": "To improve the Local Crypto Tracker app, focus on integrating real-time data updates, adding local market analysis tools, and enhancing user interface design for better usability.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 8109
+      "score": 8348
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 6706
+      "score": 6752
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 5888
+      "score": 5919
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5531
+      "score": 5567
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4867
+      "score": 4883
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4596
+      "score": 4616
     }
   ]
 }
