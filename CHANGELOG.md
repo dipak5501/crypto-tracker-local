@@ -5759,3 +5759,21 @@ Signals:
 - alesha-pro/llm.asm
 - nexu-io/opengame
 - Reukix/Reloc
+
+## 2026-12-05 — web-learn-2026-12-05T06
+
+Local Crypto Tracker Improvements
+
+To enhance the Local Crypto Tracker, focus on integrating real-time data updates, adding local-specific cryptocurrency options, and improving user interface for better navigation.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
+- Reukix/Reloc
