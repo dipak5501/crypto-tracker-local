@@ -5723,3 +5723,21 @@ Signals:
 - nvdriver/nvdriver
 - EL4CTEO/fast-anything
 - alesha-pro/llm.asm
+
+## 2026-12-05 — web-learn-2026-12-05T00
+
+Local Crypto Tracker Enhancements
+
+To improve the Local Crypto Tracker app, focus on integrating real-time data updates, adding local market analysis features, and enhancing user interface design for better usability.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
+- Reukix/Reloc

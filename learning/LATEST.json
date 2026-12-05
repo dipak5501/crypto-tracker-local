@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-04T21:10:02.120Z",
-  "featureId": "web-learn-2026-12-04T21",
+  "at": "2026-12-05T00:17:04.370Z",
+  "featureId": "web-learn-2026-12-05T00",
   "slug": "local-crypto",
   "idea": {
-    "headline": "Enhance Local Crypto Tracker with Public Trend Signals",
-    "summary": "By integrating public trend signals, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their area. This will enhance user experience and ensure they stay informed about market movements.",
+    "headline": "Local Crypto Tracker Enhancements",
+    "summary": "To improve the Local Crypto Tracker app, focus on integrating real-time data updates, adding local market analysis features, and enhancing user interface design for better usability.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -14,75 +14,75 @@
   "signals": [
     {
       "source": "github_search",
-      "title": "4lwayz/portwatch-vi",
-      "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8442
-    },
-    {
-      "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 7512
+      "score": 7712
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 6630
-    },
-    {
-      "source": "github_search",
-      "title": "EL4CTEO/fast-anything",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 6430
+      "score": 6660
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 5814
+      "score": 5833
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5447
+      "score": 5456
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4840
+      "score": 4843
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4535
+      "score": 4558
     },
     {
       "source": "github_search",
       "title": "DeadInternetStudios/100x-engineer-skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "score": 4248
-    },
-    {
-      "source": "github_search",
-      "title": "readmet3xt-lab/foxhound",
-      "url": "https://github.com/readmet3xt-lab/foxhound",
-      "score": 3461
+      "score": 4264
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 3107
+      "score": 3160
     },
     {
       "source": "github_search",
-      "title": "xikhar/papercraft",
-      "url": "https://github.com/xikhar/papercraft",
-      "score": 2898
+      "title": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "score": 2827
+    },
+    {
+      "source": "github_search",
+      "title": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "score": 2297
+    },
+    {
+      "source": "github_search",
+      "title": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "score": 2244
+    },
+    {
+      "source": "github_search",
+      "title": "os6/nospeaker",
+      "url": "https://github.com/os6/nospeaker",
+      "score": 2214
     }
   ]
 }
