@@ -5993,3 +5993,21 @@ Signals:
 - alesha-pro/llm.asm
 - nexu-io/opengame
 - gamingwithhomie/larp
+
+## 2026-12-06 — web-learn-2026-12-06T23
+
+Local Crypto Tracker Improvements
+
+To enhance the Local Crypto Tracker, improvements should focus on integrating real-time data feeds, improving user interface responsiveness, and adding local-specific cryptocurrency tracking options.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
+- gamingwithhomie/larp
