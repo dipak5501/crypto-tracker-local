@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T16:50:17.091Z",
+  "updatedAt": "2026-12-06T19:57:33.798Z",
   "app": "Local Crypto Tracker",
-  "headline": "Local Crypto Tracker Enhancements",
-  "summary": "To improve the Local Crypto Tracker, focus on integrating real-time data feeds for more accurate price tracking and adding local market analysis to provide relevant insights. Additionally, implement a user-friendly interface with customizable alerts for price changes.",
+  "headline": "Enhance Local Crypto Tracker with Public Trend Signals",
+  "summary": "By integrating public trend signals, the Local Crypto Tracker can provide more accurate and relevant cryptocurrency price tracking for users in their local area. This improvement will help users make informed decisions about their investments.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 10900
+      "score": 11043
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7268
+      "score": 7302
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6302
+      "score": 6335
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5784
+      "score": 5803
+    },
+    {
+      "source": "github_search",
+      "title": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "score": 5155
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4972
-    },
-    {
-      "source": "github_search",
-      "title": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4780
+      "score": 4982
     }
   ]
 }
