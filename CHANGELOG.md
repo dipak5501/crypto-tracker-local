@@ -5885,3 +5885,21 @@ Signals:
 - alesha-pro/llm.asm
 - nexu-io/opengame
 - Reukix/Reloc
+
+## 2026-12-06 — web-learn-2026-12-06T04
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+Integrate real-time data from public repositories to improve the accuracy and relevance of cryptocurrency price tracking in your local area. This will provide users with more reliable information, enhancing their investment decisions.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
+- Reukix/Reloc
