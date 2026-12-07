@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-07T08:26:00.262Z",
-  "featureId": "web-learn-2026-12-07T08",
+  "at": "2026-12-07T11:33:06.274Z",
+  "featureId": "web-learn-2026-12-07T11",
   "slug": "local-crypto",
   "idea": {
     "headline": "Local Crypto Tracker Improvements",
-    "summary": "To enhance the Local Crypto Tracker, focus on integrating real-time data updates, adding a user-friendly interface for easy navigation, and incorporating local-specific cryptocurrency trends.",
+    "summary": "To enhance the Local Crypto Tracker app, we can integrate real-time cryptocurrency price updates, add a feature for tracking local market trends, and implement user-friendly interface improvements.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 11794
-    },
-    {
-      "source": "github_search",
-      "title": "nvdriver/nvdriver",
-      "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7414
+      "score": 12039
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 6977
+      "score": 7482
+    },
+    {
+      "source": "github_search",
+      "title": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "score": 7440
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6473
+      "score": 6497
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5925
+      "score": 5965
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 5016
+      "score": 5025
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4864
+      "score": 4880
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 4666
+      "score": 4756
     },
     {
       "source": "github_search",
       "title": "baidu/Unlimited-SVG",
       "url": "https://github.com/baidu/Unlimited-SVG",
-      "score": 3595
+      "score": 3665
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 2850
+      "score": 2888
     },
     {
       "source": "github_search",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "score": 2722
+      "score": 2786
     },
     {
       "source": "github_search",
       "title": "beautifulrem/tdl-next",
       "url": "https://github.com/beautifulrem/tdl-next",
-      "score": 2482
+      "score": 2511
     }
   ]
 }
