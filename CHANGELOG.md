@@ -6083,3 +6083,21 @@ Signals:
 - nvdriver/nvdriver
 - alesha-pro/llm.asm
 - nexu-io/opengame
+
+## 2026-12-07 — web-learn-2026-12-07T14
+
+Local Crypto Tracker Improvements
+
+To enhance the Local Crypto Tracker app, focus on improving data accuracy through secure hardware design, ensuring offline functionality using LoRa technology for off-grid areas, and integrating AI-driven features to predict trends without relying on constant internet access.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- Hardware design rules you should never break
+- NSA weighing restrictions on AI-powered cryptography work
+- RCE Exploit in TeamViewer
+- FreeCAD 26.3 released, moving to three releases a year
+- No Internet, No Problem: LoRa for an Off-Grid Alpine Hut
