@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Local Crypto Tracker Improvements
 
-To enhance the Local Crypto Tracker app, focus on improving data accuracy through secure hardware design, ensuring offline functionality using LoRa technology for off-grid areas, and integrating AI-driven features to predict trends without relying on constant internet access.
+To enhance the Local Crypto Tracker, focus on integrating real-time data updates, adding local-specific cryptocurrency options, and incorporating user feedback mechanisms to improve usability.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
