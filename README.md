@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Local Crypto Tracker Improvements
 
-To enhance the Local Crypto Tracker app, focus on improving user interface responsiveness, integrating real-time data updates, and adding local-specific cryptocurrency options.
+To enhance the Local Crypto Tracker, focus on integrating real-time data updates, adding a user-friendly interface for easy navigation, and incorporating local-specific cryptocurrency trends.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
