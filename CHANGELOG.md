@@ -6227,3 +6227,21 @@ Signals:
 - nvdriver/nvdriver
 - alesha-pro/llm.asm
 - nexu-io/opengame
+
+## 2026-12-08 — web-learn-2026-12-08T15
+
+Local Crypto Tracker Improvements
+
+To enhance the Local Crypto Tracker app, focus on improving user interface responsiveness, integrating real-time data updates, and adding local-specific cryptocurrency options.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T12:27:46.837Z",
+  "updatedAt": "2026-12-08T15:34:57.479Z",
   "app": "Local Crypto Tracker",
-  "headline": "Local Crypto Tracker Enhancements",
-  "summary": "To improve the Local Crypto Tracker app, focus on integrating real-time data updates, adding local market analysis tools, and enhancing user interface for better usability.",
+  "headline": "Local Crypto Tracker Improvements",
+  "summary": "To enhance the Local Crypto Tracker app, focus on improving user interface responsiveness, integrating real-time data updates, and adding local-specific cryptocurrency options.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 13420
+      "score": 13579
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 10662
+      "score": 11098
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7665
+      "score": 7684
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6664
+      "score": 6692
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 6193
+      "score": 6220
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 5482
+      "score": 5567
     }
   ]
 }
