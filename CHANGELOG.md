@@ -6389,3 +6389,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - gary23w/f-ck_data_brokers
+
+## 2026-12-09 — web-learn-2026-12-09T19
+
+Local Crypto Tracker Improvements
+
+To enhance the Local Crypto Tracker, focus on integrating real-time data updates, adding local market analysis tools, and improving user interface for better navigation.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- mxhm11cr/WSM
+- gary23w/f-ck_data_brokers
