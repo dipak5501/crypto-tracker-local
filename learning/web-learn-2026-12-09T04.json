@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-09T04:02:23.719Z",
+  "featureId": "web-learn-2026-12-09T04",
+  "slug": "local-crypto",
+  "idea": {
+    "headline": "Improve Local Crypto Tracker with Public Trend Signals",
+    "summary": "By integrating public trend signals, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their local area. This will enhance user experience and trust in the app.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "score": 14164
+    },
+    {
+      "source": "github_search",
+      "title": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "score": 12355
+    },
+    {
+      "source": "github_search",
+      "title": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "score": 7752
+    },
+    {
+      "source": "github_search",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 5855
+    },
+    {
+      "source": "github_search",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 5070
+    },
+    {
+      "source": "github_search",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 3656
+    },
+    {
+      "source": "github_search",
+      "title": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "score": 3363
+    },
+    {
+      "source": "github_search",
+      "title": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "score": 3242
+    },
+    {
+      "source": "github_search",
+      "title": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "score": 2871
+    },
+    {
+      "source": "github_search",
+      "title": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "score": 2809
+    },
+    {
+      "source": "github_search",
+      "title": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "score": 2432
+    },
+    {
+      "source": "github_search",
+      "title": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "score": 2278
+    }
+  ]
+}
