@@ -6371,3 +6371,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - gary23w/f-ck_data_brokers
+
+## 2026-12-09 — web-learn-2026-12-09T16
+
+Improve Local Crypto Tracker with Public Trend Signals
+
+By incorporating public trend signals, the Local Crypto Tracker can enhance its accuracy and provide more relevant information to users. This will help in making better investment decisions based on local market trends.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- mxhm11cr/WSM
+- gary23w/f-ck_data_brokers
