@@ -6479,3 +6479,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-10 — web-learn-2026-12-10T11
+
+Enhance Local Crypto Tracker with Real-Time Data and User Feedback
+
+To improve the Local Crypto Tracker, integrate real-time cryptocurrency price updates and implement a user feedback system to gather insights on local trends. Additionally, optimize the app’s performance for faster data retrieval and smoother user experience.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
