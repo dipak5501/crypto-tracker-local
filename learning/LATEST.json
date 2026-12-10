@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-10T04:54:56.791Z",
-  "featureId": "web-learn-2026-12-10T04",
+  "at": "2026-12-10T08:01:39.428Z",
+  "featureId": "web-learn-2026-12-10T08",
   "slug": "local-crypto",
   "idea": {
-    "headline": "Optimize Local Crypto Tracker",
-    "summary": "To enhance the Local Crypto Tracker, focus on improving user interface responsiveness and adding local-specific crypto assets. Implement real-time price updates to ensure accuracy and relevance for users in your area.",
+    "headline": "Local Crypto Tracker Enhancements",
+    "summary": "To improve the Local Crypto Tracker app, focus on integrating real-time price updates, adding a local community forum for discussions, and incorporating predictive analysis based on historical data.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 16176
+      "score": 16373
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 14463
+      "score": 14742
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7850
+      "score": 7859
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6637
+      "score": 6708
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 5037
+      "score": 5290
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 3865
+      "score": 3990
     },
     {
       "source": "github_search",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "score": 3590
+      "score": 3613
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 3486
+      "score": 3525
     },
     {
       "source": "github_search",
       "title": "ibelick/skills",
       "url": "https://github.com/ibelick/skills",
-      "score": 2911
+      "score": 2923
     },
     {
       "source": "github_search",
       "title": "MiniMax-AI/MFlashKV",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "score": 2692
+      "score": 2739
+    },
+    {
+      "source": "github_search",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 2619
     },
     {
       "source": "github_search",
       "title": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "score": 2441
-    },
-    {
-      "source": "github_search",
-      "title": "xikhar/pixelcore",
-      "url": "https://github.com/xikhar/pixelcore",
-      "score": 2290
+      "score": 2540
     }
   ]
 }
