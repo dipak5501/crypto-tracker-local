@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T11:08:18.531Z",
+  "updatedAt": "2026-12-10T14:15:04.557Z",
   "app": "Local Crypto Tracker",
-  "headline": "Enhance Local Crypto Tracker with Real-Time Data and User Feedback",
-  "summary": "To improve the Local Crypto Tracker, integrate real-time cryptocurrency price updates and implement a user feedback system to gather insights on local trends. Additionally, optimize the app’s performance for faster data retrieval and smoother user experience.",
+  "headline": "Enhance Local Crypto Tracker with Trend Signals",
+  "summary": "Utilize public trend signals to improve the accuracy and relevance of cryptocurrency price tracking in local-crypto, making it a more reliable tool for users interested in regional market trends.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 16583
+      "score": 16781
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 14997
+      "score": 15214
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7872
+      "score": 7891
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6772
+      "score": 6819
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 5517
+      "score": 5619
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4059
+      "score": 4126
     }
   ]
 }
