@@ -6533,3 +6533,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-10 — web-learn-2026-12-10T20
+
+Optimize Local Crypto Tracker with Public Trend Signals
+
+By incorporating public trend signals, the Local Crypto Tracker can enhance its accuracy and user experience. This improvement will make it more reliable for users tracking cryptocurrency prices locally.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
