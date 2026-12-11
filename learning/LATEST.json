@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-10T23:34:39.533Z",
-  "featureId": "web-learn-2026-12-10T23",
+  "at": "2026-12-11T02:41:22.153Z",
+  "featureId": "web-learn-2026-12-11T02",
   "slug": "local-crypto",
   "idea": {
-    "headline": "Local Crypto Tracker Improvements",
-    "summary": "To enhance the Local Crypto Tracker, focus on integrating real-time data updates, adding local market analysis features, and improving user interface design for better usability.",
+    "headline": "Update Local Crypto Tracker with Trend Analysis",
+    "summary": "To enhance the Local Crypto Tracker, integrate real-time market trend signals and local-specific data to provide users with more accurate and relevant cryptocurrency price information. Implement user-friendly visualizations such as charts and graphs for easy understanding of trends.",
     "actions": [
-      "[object Object]",
-      "[object Object]",
-      "[object Object]"
+      "Integrate public API services like CoinGecko or CoinMarketCap to fetch live cryptocurrency prices and trends specific to the user's location.",
+      "Develop a feature that analyzes historical data to predict future price movements, giving users insights into potential investment opportunities.",
+      "Add interactive charts and graphs to display price trends over time, making it easier for users to understand market dynamics."
     ]
   },
   "signals": [
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 17422
+      "score": 17552
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15580
-    },
-    {
-      "source": "github_search",
-      "title": "nvdriver/nvdriver",
-      "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7942
+      "score": 15649
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6934
+      "score": 6961
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 5769
+      "score": 5856
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 4728
+      "score": 5116
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4188
+      "score": 4211
     },
     {
       "source": "github_search",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "score": 3688
+      "score": 3700
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 3629
+      "score": 3665
     },
     {
       "source": "github_search",
       "title": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
-      "score": 3018
+      "score": 3047
     },
     {
       "source": "github_search",
       "title": "ibelick/skills",
       "url": "https://github.com/ibelick/skills",
-      "score": 2976
+      "score": 2984
     },
     {
       "source": "github_search",
       "title": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "score": 2920
+      "score": 2926
+    },
+    {
+      "source": "github_search",
+      "title": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "score": 2882
     }
   ]
 }

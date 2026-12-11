@@ -6569,3 +6569,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-11 — web-learn-2026-12-11T02
+
+Update Local Crypto Tracker with Trend Analysis
+
+To enhance the Local Crypto Tracker, integrate real-time market trend signals and local-specific data to provide users with more accurate and relevant cryptocurrency price information. Implement user-friendly visualizations such as charts and graphs for easy understanding of trends.
+
+Suggested actions:
+- Integrate public API services like CoinGecko or CoinMarketCap to fetch live cryptocurrency prices and trends specific to the user's location.
+- Develop a feature that analyzes historical data to predict future price movements, giving users insights into potential investment opportunities.
+- Add interactive charts and graphs to display price trends over time, making it easier for users to understand market dynamics.
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
+- tiann/iDroid
