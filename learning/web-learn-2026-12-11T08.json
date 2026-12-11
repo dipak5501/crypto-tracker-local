@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-11T08:55:27.296Z",
+  "featureId": "web-learn-2026-12-11T08",
+  "slug": "local-crypto",
+  "idea": {
+    "headline": "Improve Local Crypto Tracker with Public Trend Signals",
+    "summary": "By incorporating public trend signals, the Local Crypto Tracker can enhance its accuracy and user experience. This improvement will allow users to better understand local cryptocurrency trends and make more informed decisions.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "score": 17826
+    },
+    {
+      "source": "github_search",
+      "title": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "score": 15781
+    },
+    {
+      "source": "github_search",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 7014
+    },
+    {
+      "source": "github_search",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 6092
+    },
+    {
+      "source": "github_search",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 5994
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 4259
+    },
+    {
+      "source": "github_search",
+      "title": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "score": 3732
+    },
+    {
+      "source": "github_search",
+      "title": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "score": 3731
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "score": 3102
+    },
+    {
+      "source": "github_search",
+      "title": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "score": 3010
+    },
+    {
+      "source": "github_search",
+      "title": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "score": 3004
+    },
+    {
+      "source": "github_search",
+      "title": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "score": 2932
+    }
+  ]
+}

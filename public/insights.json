@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T05:48:22.488Z",
+  "updatedAt": "2026-12-11T08:55:27.296Z",
   "app": "Local Crypto Tracker",
-  "headline": "Local Crypto Tracker Enhancements",
-  "summary": "To improve the Local Crypto Tracker, focus on integrating real-time market data updates, adding local currency conversion options, and implementing user-friendly interface design improvements.",
+  "headline": "Improve Local Crypto Tracker with Public Trend Signals",
+  "summary": "By incorporating public trend signals, the Local Crypto Tracker can enhance its accuracy and user experience. This improvement will allow users to better understand local cryptocurrency trends and make more informed decisions.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 17676
+      "score": 17826
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15712
+      "score": 15781
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6991
-    },
-    {
-      "source": "github_search",
-      "title": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 5920
+      "score": 7014
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 5537
+      "score": 6092
+    },
+    {
+      "source": "github_search",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 5994
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4236
+      "score": 4259
     }
   ]
 }
