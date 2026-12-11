@@ -6587,3 +6587,21 @@ Signals:
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
 - tiann/iDroid
+
+## 2026-12-11 — web-learn-2026-12-11T05
+
+Local Crypto Tracker Enhancements
+
+To improve the Local Crypto Tracker, focus on integrating real-time market data updates, adding local currency conversion options, and implementing user-friendly interface design improvements.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
+- tiann/iDroid
