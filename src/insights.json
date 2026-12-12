@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-12T06:42:50.576Z",
+  "updatedAt": "2026-12-12T09:50:01.178Z",
   "app": "Local Crypto Tracker",
-  "headline": "Update Local Crypto Tracker with Trend Signals",
-  "summary": "Enhance the Local Crypto Tracker by integrating real-time trend signals to provide more accurate and relevant cryptocurrency price tracking for local users, improving user experience and engagement.",
+  "headline": "Improve Local Crypto Tracker with Public Trend Signals",
+  "summary": "By incorporating public trend signals, the Local Crypto Tracker can enhance its accuracy and user experience. This improvement will help users make more informed decisions about their cryptocurrency investments in their local area.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 18648
+      "score": 18751
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 16206
+      "score": 16274
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 8639
+      "score": 8933
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7128
+      "score": 7143
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 6286
+      "score": 6328
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 5255
+      "score": 5376
     }
   ]
 }

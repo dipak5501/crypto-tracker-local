@@ -6749,3 +6749,21 @@ Signals:
 - tiann/iDroid
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-12 — web-learn-2026-12-12T09
+
+Improve Local Crypto Tracker with Public Trend Signals
+
+By incorporating public trend signals, the Local Crypto Tracker can enhance its accuracy and user experience. This improvement will help users make more informed decisions about their cryptocurrency investments in their local area.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
