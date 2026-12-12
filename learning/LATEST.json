@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-12T03:35:56.848Z",
-  "featureId": "web-learn-2026-12-12T03",
+  "at": "2026-12-12T06:42:50.576Z",
+  "featureId": "web-learn-2026-12-12T06",
   "slug": "local-crypto",
   "idea": {
-    "headline": "Improve Local Crypto Tracker with Public Trend Signals",
-    "summary": "By integrating public trend signals, the Local Crypto Tracker can offer more accurate and timely cryptocurrency price updates for users in their area. This improvement will enhance user experience and provide valuable insights into local market trends.",
+    "headline": "Update Local Crypto Tracker with Trend Signals",
+    "summary": "Enhance the Local Crypto Tracker by integrating real-time trend signals to provide more accurate and relevant cryptocurrency price tracking for local users, improving user experience and engagement.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 18564
+      "score": 18648
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 16151
+      "score": 16206
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 8317
+      "score": 8639
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7116
+      "score": 7128
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 6247
+      "score": 6286
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 5120
+      "score": 5255
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4360
-    },
-    {
-      "source": "github_search",
-      "title": "openai/mcpfs",
-      "url": "https://github.com/openai/mcpfs",
-      "score": 3820
+      "score": 4372
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 3716
+      "score": 3927
+    },
+    {
+      "source": "github_search",
+      "title": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "score": 3827
     },
     {
       "source": "github_search",
       "title": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
-      "score": 3483
+      "score": 3524
     },
     {
       "source": "github_search",
       "title": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "score": 3387
+      "score": 3432
     },
     {
       "source": "github_search",
       "title": "ibelick/skills",
       "url": "https://github.com/ibelick/skills",
-      "score": 3052
+      "score": 3056
     }
   ]
 }

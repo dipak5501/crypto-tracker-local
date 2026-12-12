@@ -6731,3 +6731,21 @@ Signals:
 - tiann/iDroid
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-12 — web-learn-2026-12-12T06
+
+Update Local Crypto Tracker with Trend Signals
+
+Enhance the Local Crypto Tracker by integrating real-time trend signals to provide more accurate and relevant cryptocurrency price tracking for local users, improving user experience and engagement.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
