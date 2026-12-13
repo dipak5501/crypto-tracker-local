@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-13T10:47:46.025Z",
+  "updatedAt": "2026-12-13T13:55:07.885Z",
   "app": "Local Crypto Tracker",
-  "headline": "Local Crypto Tracker Enhancements",
-  "summary": "To improve the Local Crypto Tracker app, focus on integrating real-time data feeds for local cryptocurrencies, adding a feature to analyze historical price trends, and implementing user-friendly interface improvements.",
+  "headline": "Improvements for Local Crypto Tracker",
+  "summary": "To enhance the Local Crypto Tracker, focus on integrating real-time data updates, adding local market analysis tools, and improving user interface design to make it more intuitive and user-friendly.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 21643
+      "score": 22217
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 16578
+      "score": 16613
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 10784
+      "score": 10992
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7258
+      "score": 7273
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 6758
+      "score": 7107
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 6744
+      "score": 6851
     }
   ]
 }
