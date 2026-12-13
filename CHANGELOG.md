@@ -6929,3 +6929,21 @@ Signals:
 - tiann/iDroid
 - mxhm11cr/WSM
 - skuza-oss/vodka
+
+## 2026-12-13 — web-learn-2026-12-13T17
+
+Local Crypto Tracker Improvements
+
+To enhance the Local Crypto Tracker, focus on integrating real-time data updates, adding a user-friendly interface for easier navigation, and implementing a feature to track local community insights.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- skuza-oss/vodka
+- mxhm11cr/WSM
