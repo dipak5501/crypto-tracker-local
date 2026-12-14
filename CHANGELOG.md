@@ -7073,3 +7073,21 @@ Signals:
 - tiann/iDroid
 - skuza-oss/vodka
 - mxhm11cr/WSM
+
+## 2026-12-14 — web-learn-2026-12-14T18
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+Integrate real-time market trends and local-specific data to improve the accuracy and relevance of cryptocurrency price tracking in your area, ensuring users have access to the most up-to-date information. Implement user-friendly interface updates based on feedback from public repositories to enhance usability.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- skuza-oss/vodka
+- mxhm11cr/WSM
