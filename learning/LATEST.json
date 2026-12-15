@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-15T12:44:05.987Z",
-  "featureId": "web-learn-2026-12-15T12",
+  "at": "2026-12-15T15:50:30.017Z",
+  "featureId": "web-learn-2026-12-15T15",
   "slug": "local-crypto",
   "idea": {
-    "headline": "Local Crypto Tracker Enhancements",
-    "summary": "To improve the Local Crypto Tracker, we can integrate real-time local cryptocurrency price updates and add a feature for users to set custom alerts based on their preferred thresholds. Additionally, incorporating a user-friendly interface that displays historical trends will help users better understand market movements.",
+    "headline": "Local Crypto Tracker Improvements",
+    "summary": "To enhance the Local Crypto Tracker, focus on integrating real-time price updates, adding local market analysis tools, and incorporating user-friendly interface improvements to better serve the needs of cryptocurrency enthusiasts in your area.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 27432
+      "score": 27747
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 17070
+      "score": 17096
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 13604
+      "score": 13740
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 10730
+      "score": 10951
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 7616
+      "score": 7665
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7502
+      "score": 7518
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 6854
+      "score": 6920
     },
     {
       "source": "github_search",
       "title": "LewisOrton/tailremote",
       "url": "https://github.com/LewisOrton/tailremote",
-      "score": 6167
+      "score": 6519
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4611
+      "score": 4616
     },
     {
       "source": "github_search",
       "title": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
-      "score": 3943
+      "score": 3961
+    },
+    {
+      "source": "github_search",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 3502
     },
     {
       "source": "github_search",
       "title": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "score": 3474
-    },
-    {
-      "source": "github_search",
-      "title": "anshpay/simbox",
-      "url": "https://github.com/anshpay/simbox",
-      "score": 3405
+      "score": 3475
     }
   ]
 }

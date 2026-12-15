@@ -7199,3 +7199,21 @@ Signals:
 - tiann/iDroid
 - skuza-oss/vodka
 - HKUDS/Game-Anything
+
+## 2026-12-15 — web-learn-2026-12-15T15
+
+Local Crypto Tracker Improvements
+
+To enhance the Local Crypto Tracker, focus on integrating real-time price updates, adding local market analysis tools, and incorporating user-friendly interface improvements to better serve the needs of cryptocurrency enthusiasts in your area.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- skuza-oss/vodka
+- HKUDS/Game-Anything
