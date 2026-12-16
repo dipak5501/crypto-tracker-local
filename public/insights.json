@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T22:05:23.331Z",
+  "updatedAt": "2026-12-16T01:12:56.754Z",
   "app": "Local Crypto Tracker",
-  "headline": "Local Crypto Tracker Enhancements",
-  "summary": "To improve the Local Crypto Tracker app, focus on integrating real-time data updates, adding a user-friendly interface for easy navigation, and incorporating local market analysis to provide more relevant insights.",
+  "headline": "Enhance Local Crypto Tracker with Public Trend Signals",
+  "summary": "By integrating public trend signals, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for local users. This will help users make better-informed decisions about their investments.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -11,39 +11,39 @@
   "signals": [
     {
       "source": "github_search",
-      "title": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "score": 28174
-    },
-    {
-      "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 13910
+      "score": 13996
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 11347
+      "score": 11469
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 7732
+      "score": 7773
     },
     {
       "source": "github_search",
-      "title": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7532
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 7008
     },
     {
       "source": "github_search",
-      "title": "LewisOrton/tailremote",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "score": 7012
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 6867
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 4630
     }
   ]
 }
