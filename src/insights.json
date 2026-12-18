@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T18:53:48.323Z",
+  "updatedAt": "2026-12-18T22:00:23.691Z",
   "app": "Local Crypto Tracker",
   "headline": "Enhance Local Crypto Tracker with Public Trend Signals",
-  "summary": "By integrating public trend signals from repositories like freefall and awesome-claude-trading, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price predictions for users in their area. This will improve user experience and trust in the app.",
+  "summary": "By integrating real-time trend signals from public repositories, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their area. This improvement will significantly enhance user experience and decision-making capabilities.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 29940
+      "score": 30313
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 16142
+      "score": 16203
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 13930
+      "score": 14027
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 8363
+      "score": 8377
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 7896
+      "score": 7918
     },
     {
       "source": "github_search",
-      "title": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "score": 5561
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 6332
     }
   ]
 }
