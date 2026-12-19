@@ -7721,3 +7721,21 @@ Signals:
 - skuza-oss/vodka
 - anthropics/rattle
 - HKUDS/Game-Anything
+
+## 2026-12-19 — web-learn-2026-12-19T10
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+Integrate real-time local market data and sentiment analysis to improve the accuracy of cryptocurrency price tracking in your area, enhancing user experience through personalized alerts based on user location.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- tiann/iDroid
+- anthropics/rattle
+- skuza-oss/vodka
+- HKUDS/Game-Anything
