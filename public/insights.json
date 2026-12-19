@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T13:40:38.075Z",
+  "updatedAt": "2026-12-19T16:48:32.568Z",
   "app": "Local Crypto Tracker",
-  "headline": "Enhance Local Crypto Tracker with Public Trend Signals",
-  "summary": "Integrate real-time local market data and AI-driven analysis to improve the accuracy and relevance of cryptocurrency price tracking in your area. Utilize community insights for better user engagement and personalized recommendations.",
+  "headline": "Enhance Local Crypto Tracker with AI Trends",
+  "summary": "Integrate real-time cryptocurrency price predictions using machine learning models and sentiment analysis from social media to improve the accuracy of local crypto trends. Implement a user-friendly interface for easy visualization of data through interactive charts and graphs.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 32511
-    },
-    {
-      "source": "github_search",
-      "title": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "score": 16744
+      "score": 33024
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 16486
+      "score": 18390
+    },
+    {
+      "source": "github_search",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 16893
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 14507
+      "score": 14660
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 8478
+      "score": 8500
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8070
+      "score": 8108
     }
   ]
 }
