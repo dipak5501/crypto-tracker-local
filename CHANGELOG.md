@@ -7739,3 +7739,21 @@ Signals:
 - anthropics/rattle
 - skuza-oss/vodka
 - HKUDS/Game-Anything
+
+## 2026-12-19 — web-learn-2026-12-19T13
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+Integrate real-time local market data and AI-driven analysis to improve the accuracy and relevance of cryptocurrency price tracking in your area. Utilize community insights for better user engagement and personalized recommendations.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- tiann/iDroid
+- anthropics/rattle
+- skuza-oss/vodka
+- HKUDS/Game-Anything
