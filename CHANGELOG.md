@@ -7919,3 +7919,21 @@ Signals:
 - tiann/iDroid
 - the-shop/mitnc
 - 51bodila/all-uncensored-ai
+
+## 2026-12-20 — web-learn-2026-12-20T21
+
+Local Crypto Tracker Update
+
+To enhance Local Crypto Tracker, integrate real-time market data from the RitOnchain/awesome-claude-trading API to provide up-to-date cryptocurrency prices. Implement a user-friendly interface using components from jonathanmuller/NoModem for a seamless experience. Finally, incorporate a feature to visualize trends with saadkamal/opensky's charting tools.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- tiann/iDroid
+- the-shop/mitnc
+- 51bodila/all-uncensored-ai
