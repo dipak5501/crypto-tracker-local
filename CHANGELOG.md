@@ -7829,3 +7829,21 @@ Signals:
 - tiann/iDroid
 - 51bodila/all-uncensored-ai
 - saadkamal/opensky
+
+## 2026-12-20 — web-learn-2026-12-20T05
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+Integrate real-time market data and predictive analytics from public repositories to improve the accuracy and relevance of cryptocurrency price tracking in your local area, making the app more useful for users interested in regional crypto trends.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- tiann/iDroid
+- 51bodila/all-uncensored-ai
+- saadkamal/opensky
