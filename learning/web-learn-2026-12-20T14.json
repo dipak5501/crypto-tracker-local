@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-20T14:45:52.936Z",
+  "featureId": "web-learn-2026-12-20T14",
+  "slug": "local-crypto",
+  "idea": {
+    "headline": "Enhancing Local Crypto Tracker with Public Trend Signals",
+    "summary": "By integrating public trend signals from repositories like 'RitOnchain/awesome-claude-trading', 'saadkamal/opensky', and 'walidboulanouar/freefall', the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates, enhancing user experience and decision-making.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 35364
+    },
+    {
+      "source": "github_search",
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 24030
+    },
+    {
+      "source": "github_search",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 17494
+    },
+    {
+      "source": "github_search",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 8758
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 8217
+    },
+    {
+      "source": "github_search",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "score": 6875
+    },
+    {
+      "source": "github_search",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 6446
+    },
+    {
+      "source": "github_search",
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "score": 6200
+    },
+    {
+      "source": "github_search",
+      "title": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "score": 5040
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 4746
+    },
+    {
+      "source": "github_search",
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "score": 4315
+    },
+    {
+      "source": "github_search",
+      "title": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "score": 4157
+    }
+  ]
+}

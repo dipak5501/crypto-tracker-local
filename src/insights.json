@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T11:37:51.602Z",
+  "updatedAt": "2026-12-20T14:45:52.936Z",
   "app": "Local Crypto Tracker",
-  "headline": "Enhance Local Crypto Tracker with AI-Powered Insights",
-  "summary": "Integrate real-time cryptocurrency price analysis and trend predictions using AI models to provide users with more accurate and timely information. Enhance user experience by offering personalized alerts based on user preferences.",
+  "headline": "Enhancing Local Crypto Tracker with Public Trend Signals",
+  "summary": "By integrating public trend signals from repositories like 'RitOnchain/awesome-claude-trading', 'saadkamal/opensky', and 'walidboulanouar/freefall', the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates, enhancing user experience and decision-making.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 34970
+      "score": 35364
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 23189
+      "score": 24030
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 17385
-    },
-    {
-      "source": "github_search",
-      "title": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8208
+      "score": 17494
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 6704
+      "score": 8758
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 8217
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 6586
+      "score": 6875
     }
   ]
 }

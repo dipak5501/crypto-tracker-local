@@ -7883,3 +7883,21 @@ Signals:
 - tiann/iDroid
 - 51bodila/all-uncensored-ai
 - the-shop/mitnc
+
+## 2026-12-20 — web-learn-2026-12-20T14
+
+Enhancing Local Crypto Tracker with Public Trend Signals
+
+By integrating public trend signals from repositories like 'RitOnchain/awesome-claude-trading', 'saadkamal/opensky', and 'walidboulanouar/freefall', the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates, enhancing user experience and decision-making.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- tiann/iDroid
+- the-shop/mitnc
+- 51bodila/all-uncensored-ai
