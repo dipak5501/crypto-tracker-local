@@ -7955,3 +7955,21 @@ Signals:
 - tiann/iDroid
 - the-shop/mitnc
 - 51bodila/all-uncensored-ai
+
+## 2026-12-21 — web-learn-2026-12-21T03
+
+Enhance Local Crypto Tracker with Trend Analysis Tools
+
+Integrate real-time market trend analysis tools to provide users with more accurate and timely cryptocurrency price tracking, and incorporate local-specific data sources to refine the app’s relevance for regional investors.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- tiann/iDroid
+- the-shop/mitnc
+- 51bodila/all-uncensored-ai
