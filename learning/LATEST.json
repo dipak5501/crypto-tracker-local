@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-20T21:00:11.636Z",
-  "featureId": "web-learn-2026-12-20T21",
+  "at": "2026-12-21T00:07:37.682Z",
+  "featureId": "web-learn-2026-12-21T00",
   "slug": "local-crypto",
   "idea": {
-    "headline": "Local Crypto Tracker Update",
-    "summary": "To enhance Local Crypto Tracker, integrate real-time market data from the RitOnchain/awesome-claude-trading API to provide up-to-date cryptocurrency prices. Implement a user-friendly interface using components from jonathanmuller/NoModem for a seamless experience. Finally, incorporate a feature to visualize trends with saadkamal/opensky's charting tools.",
+    "headline": "Enhance Local Crypto Tracker with Public Trend Signals",
+    "summary": "By integrating public trend signals, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price tracking. This improvement will help users make better-informed decisions about their investments in local cryptocurrencies.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 35890
+      "score": 36081
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 25237
+      "score": 25649
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 17634
+      "score": 17675
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 11430
+      "score": 12086
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8240
+      "score": 8258
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 7392
+      "score": 7584
     },
     {
       "source": "github_search",
       "title": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 6551
+      "score": 6590
     },
     {
       "source": "github_search",
       "title": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "score": 6227
+      "score": 6245
     },
     {
       "source": "github_search",
       "title": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "score": 5332
+      "score": 5410
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4753
+      "score": 4755
     },
     {
       "source": "github_search",
       "title": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
-      "score": 4449
+      "score": 4506
     },
     {
       "source": "github_search",
-      "title": "sai2fast/zword",
-      "url": "https://github.com/sai2fast/zword",
-      "score": 4428
+      "title": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "score": 4116
     }
   ]
 }
