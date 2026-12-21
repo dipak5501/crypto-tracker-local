@@ -8009,3 +8009,21 @@ Signals:
 - tiann/iDroid
 - the-shop/mitnc
 - jonathanmuller/NoModem
+
+## 2026-12-21 — web-learn-2026-12-21T12
+
+Enhance Local Crypto Tracker with AI Trends
+
+By integrating machine learning and AI trends, the Local Crypto Tracker can provide more accurate price predictions and personalized investment advice for users in their area.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- tiann/iDroid
+- the-shop/mitnc
+- jonathanmuller/NoModem
