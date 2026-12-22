@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-22T20:05:04.702Z",
-  "featureId": "web-learn-2026-12-22T20",
+  "at": "2026-12-22T23:13:38.416Z",
+  "featureId": "web-learn-2026-12-22T23",
   "slug": "local-crypto",
   "idea": {
-    "headline": "Enhance Local Crypto Tracker with Trend Analysis",
-    "summary": "Integrate real-time trend analysis using machine learning models to provide users with more accurate and predictive insights into local cryptocurrency prices. Implement a user-friendly interface for easy data visualization, and incorporate location-based data to offer personalized tracking options.",
+    "headline": "Enhance Local Crypto Tracker with AI Trends",
+    "summary": "Integrate machine learning models for real-time price prediction and trend analysis to provide users with more accurate and insightful data. Implement a user-friendly interface using natural language processing (NLP) to make the app accessible to both tech-savvy and novice cryptocurrency traders.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,61 +16,61 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 40015
+      "score": 40145
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 31357
+      "score": 31469
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 21734
+      "score": 21933
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 18818
+      "score": 18898
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 10481
+      "score": 10559
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8412
+      "score": 8418
     },
     {
       "source": "github_search",
       "title": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "score": 7640
+      "score": 7645
     },
     {
       "source": "github_search",
       "title": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 7386
+      "score": 7423
     },
     {
       "source": "github_search",
       "title": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "score": 6745
+      "score": 6799
     },
     {
       "source": "github_search",
       "title": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
-      "score": 5346
+      "score": 5417
     },
     {
       "source": "github_search",
@@ -82,7 +82,7 @@
       "source": "github_search",
       "title": "Misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "score": 3900
+      "score": 3912
     }
   ]
 }
