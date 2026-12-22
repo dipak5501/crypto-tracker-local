@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Crypto Tracker with AI Trends
 
-Integrate real-time cryptocurrency price predictions using machine learning models from the 'RitOnchain/awesome-claude-trading' repository to improve accuracy. Incorporate sentiment analysis tools from '51bodila/quant-trading-math' for market trend insights, and use data visualization libraries like D3.js for better user experience.
+Integrate real-time cryptocurrency price predictions using machine learning models, incorporate sentiment analysis for market trend insights, and implement a user-friendly interface for better accessibility.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
