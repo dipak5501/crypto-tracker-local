@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Crypto Tracker with AI Trends
 
-Integrate machine learning models from public repositories to predict local cryptocurrency trends, improve user interface using natural language processing for better interaction, and leverage real-time data visualization libraries to display market insights.
+Integrate real-time cryptocurrency price predictions using machine learning models, incorporate sentiment analysis for market trend insights, and implement a user-friendly interface that visualizes data trends with interactive charts.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
