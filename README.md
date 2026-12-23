@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Local Crypto Tracker Update
 
-To enhance Local Crypto Tracker, integrate real-time price updates using APIs from the latest AI-driven finance services and incorporate local market trend analysis to provide more accurate insights for users in specific regions.
+To enhance the Local Crypto Tracker app, focus on integrating real-time price updates with local market trends and adding a user-friendly interface for easier navigation.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
