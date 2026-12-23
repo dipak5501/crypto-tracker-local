@@ -8261,3 +8261,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - 51bodila/all-uncensored-ai
+
+## 2026-12-23 — web-learn-2026-12-23T08
+
+Local Crypto Tracker Update
+
+To enhance Local Crypto Tracker, integrate real-time price updates using APIs from the latest AI-driven finance services and incorporate local market trend analysis to provide more accurate insights for users in specific regions.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- 51bodila/all-uncensored-ai
