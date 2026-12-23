@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Crypto Tracker with AI Trends
+**Latest:** Local Crypto Tracker Enhancements
 
-Integrate real-time cryptocurrency price predictions using machine learning models, incorporate sentiment analysis for market trend insights, and implement a user-friendly interface based on accessibility guidelines.
+To improve Local Crypto Tracker, integrate real-time price updates and local market trends using public APIs, implement a user-friendly interface for easy navigation, and add a feature to display historical price data.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
