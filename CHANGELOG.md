@@ -8351,3 +8351,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - 51bodila/all-uncensored-ai
+
+## 2026-12-24 — web-learn-2026-12-24T00
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+By integrating public trend signals, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their local area. This will help users make better-informed decisions about their investments.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- saadkamal/opensky
