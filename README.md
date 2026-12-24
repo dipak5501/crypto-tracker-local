@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Crypto Tracker with Public Trend Signals
+**Latest:** Update Local Crypto Tracker with Advanced Analytics
 
-By integrating public trend signals, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their local area. This will help users make informed decisions about their investments.
+Integrate real-time market analysis tools and local price tracking features to enhance user experience. Implement machine learning models for predictive analytics, allowing users to make informed investment decisions based on local trends.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
