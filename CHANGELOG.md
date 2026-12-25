@@ -8567,3 +8567,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - anomalyco/blood
+
+## 2026-12-25 — web-learn-2026-12-25T13
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+Utilize public trend signals to improve the accuracy and relevance of cryptocurrency price tracking in Local Crypto Tracker, making it a more reliable tool for users in their local area.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- anomalyco/blood
