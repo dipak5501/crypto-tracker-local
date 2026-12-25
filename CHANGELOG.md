@@ -8531,3 +8531,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - anomalyco/blood
+
+## 2026-12-25 — web-learn-2026-12-25T07
+
+Enhance Local Crypto Tracker with Advanced Analytics
+
+Integrate real-time market analysis tools and local-specific data sources to provide users with more accurate and relevant cryptocurrency price trends. Implement a user-friendly interface that allows for easy customization of tracking lists based on geographic location.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- anomalyco/blood
