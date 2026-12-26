@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-26T15:04:42.057Z",
-  "featureId": "web-learn-2026-12-26T15",
+  "at": "2026-12-26T18:11:49.840Z",
+  "featureId": "web-learn-2026-12-26T18",
   "slug": "local-crypto",
   "idea": {
-    "headline": "Enhance Local Crypto Tracker with Public Trend Signals",
-    "summary": "By integrating public trend signals from repositories like freefall and rattle, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price predictions for users in their local area. This will help users make better investment decisions based on real-time market trends.",
+    "headline": "Enhance Local Crypto Tracker with Real-Time Data Updates",
+    "summary": "Integrate real-time cryptocurrency price updates and local market trends to provide users with the most accurate information. Implement user-friendly interface improvements based on recent UI/UX trends to enhance usability.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 44152
+      "score": 44283
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 33435
+      "score": 33474
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 25027
+      "score": 25110
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 11798
+      "score": 11841
     },
     {
       "source": "github_search",
       "title": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 8722
+      "score": 8772
     },
     {
       "source": "github_search",
       "title": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "score": 7974
+      "score": 8019
     },
     {
       "source": "github_search",
       "title": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
-      "score": 6476
+      "score": 6498
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 5940
+      "score": 6078
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 5142
+      "score": 5613
     },
     {
       "source": "github_search",
       "title": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "score": 4856
+      "score": 4915
     },
     {
       "source": "github_search",
       "title": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "score": 4237
+      "score": 4254
     },
     {
       "source": "github_search",
       "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "score": 3890
+      "score": 3920
     }
   ]
 }
