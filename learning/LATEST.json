@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-26T02:32:36.480Z",
-  "featureId": "web-learn-2026-12-26T02",
+  "at": "2026-12-26T05:40:32.587Z",
+  "featureId": "web-learn-2026-12-26T05",
   "slug": "local-crypto",
   "idea": {
     "headline": "Local Crypto Tracker Enhancements",
-    "summary": "To improve the Local Crypto Tracker, focus on integrating real-time data updates, adding a user-friendly interface for easy navigation, and incorporating local market analysis to provide more relevant information.",
+    "summary": "To improve the Local Crypto Tracker, integrate real-time data updates from external APIs, implement a user-friendly interface for easy navigation and interaction, and add local-specific cryptocurrency tracking options.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 43699
+      "score": 43808
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 33275
+      "score": 33311
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 24738
+      "score": 24808
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 11694
+      "score": 11722
     },
     {
       "source": "github_search",
       "title": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 8533
+      "score": 8580
     },
     {
       "source": "github_search",
       "title": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "score": 7839
+      "score": 7864
     },
     {
       "source": "github_search",
       "title": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
-      "score": 6366
+      "score": 6388
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 5015
+      "score": 5293
     },
     {
       "source": "github_search",
       "title": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "score": 4675
+      "score": 4731
     },
     {
       "source": "github_search",
       "title": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "score": 4099
+      "score": 4139
     },
     {
       "source": "github_search",
       "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "score": 3812
+      "score": 3818
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 2991
+      "score": 3389
     }
   ]
 }
