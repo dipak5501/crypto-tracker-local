@@ -8747,3 +8747,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - saadkamal/opensky
+
+## 2026-12-26 — web-learn-2026-12-26T21
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+Integrate real-time local cryptocurrency trends into the Local Crypto Tracker to provide users with more accurate and relevant information, improving their trading decisions. Utilize machine learning models from repositories like rattle for predictive analysis.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- saadkamal/opensky
