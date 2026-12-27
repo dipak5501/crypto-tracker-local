@@ -8765,3 +8765,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - saadkamal/opensky
+
+## 2026-12-27 — web-learn-2026-12-27T00
+
+Local Crypto Tracker Enhancements
+
+To improve the Local Crypto Tracker, focus on integrating real-time data updates, adding local market analysis features, and enhancing user interface design for better usability.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- saadkamal/opensky
