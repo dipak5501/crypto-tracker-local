@@ -8855,3 +8855,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - saadkamal/opensky
+
+## 2026-12-27 — web-learn-2026-12-27T16
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+Integrate real-time market data and local trends to improve the accuracy of cryptocurrency price tracking in your area, making the app more useful for users interested in localized crypto investments.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- saadkamal/opensky
