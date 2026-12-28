@@ -8927,3 +8927,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - fursonek/smooth
+
+## 2026-12-28 — web-learn-2026-12-28T04
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+By integrating public trend signals from repositories like freefall and rattle, the Local Crypto Tracker can offer more accurate price predictions and market insights for local cryptocurrencies. This improvement will help users make better investment decisions based on real-time data.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- fursonek/smooth
