@@ -8981,3 +8981,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - fursonek/smooth
+
+## 2026-12-28 — web-learn-2026-12-28T14
+
+Enhance Local Crypto Tracker with Real-Time Data and User Interaction Improvements
+
+By integrating public trend signals, the Local Crypto Tracker can offer more accurate real-time cryptocurrency price updates and improved user interaction features to enhance the local tracking experience.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- fursonek/smooth
