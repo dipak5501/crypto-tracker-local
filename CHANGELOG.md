@@ -9089,3 +9089,21 @@ Signals:
 - jonathanmuller/NoModem
 - fursonek/smooth
 - yetone/alma
+
+## 2026-12-29 — web-learn-2026-12-29T08
+
+Enhance Local Crypto Tracker with Real-Time Data and Interactive Charts
+
+Integrate public trend signals to provide real-time cryptocurrency price updates and interactive charts for a more dynamic user experience. Improve the app’s usability by adding localization features to cater to specific geographical areas.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- fursonek/smooth
+- yetone/alma
