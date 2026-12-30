@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T13:08:08.312Z",
+  "updatedAt": "2026-12-30T16:17:02.951Z",
   "app": "Local Crypto Tracker",
   "headline": "Enhance Local Crypto Tracker with Real-Time Data and User-Friendly Interface",
-  "summary": "By integrating real-time cryptocurrency data feeds, improving the user interface for better navigation, and adding a notification system for price alerts, Local Crypto Tracker can provide more accurate and timely information to users.",
+  "summary": "Integrate real-time cryptocurrency price updates to ensure users have the most current information. Improve the user interface by incorporating smooth animations for a better experience, and add a feature that allows users to set custom alerts based on price changes.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 34489
+      "score": 34512
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 26242
+      "score": 26276
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 12787
+      "score": 12951
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 12401
+      "score": 12411
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 8202
+      "score": 8239
     },
     {
       "source": "github_search",
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "score": 7340
+      "score": 7449
     }
   ]
 }

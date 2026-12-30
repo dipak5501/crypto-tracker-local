@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Crypto Tracker with Real-Time Data and User-Friendly Interface
 
-By integrating real-time cryptocurrency data feeds, improving the user interface for better navigation, and adding a notification system for price alerts, Local Crypto Tracker can provide more accurate and timely information to users.
+Integrate real-time cryptocurrency price updates to ensure users have the most current information. Improve the user interface by incorporating smooth animations for a better experience, and add a feature that allows users to set custom alerts based on price changes.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
