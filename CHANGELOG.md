@@ -9197,3 +9197,21 @@ Signals:
 - jonathanmuller/NoModem
 - fursonek/smooth
 - yetone/alma
+
+## 2026-12-30 — web-learn-2026-12-30T03
+
+Enhance Local Crypto Tracker with Public Trend Signals
+
+By integrating public trend signals, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their local area. This will enhance user experience and help them make better investment decisions.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- fursonek/smooth
+- yetone/alma
