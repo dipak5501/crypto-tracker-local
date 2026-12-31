@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Crypto Tracker with Public Trend Signals
 
-By integrating public trend signals, the Local Crypto Tracker can offer more accurate and timely cryptocurrency price updates for local users. This improvement will help users make better-informed decisions regarding their investments.
+By integrating public trend signals from repositories like smooth and bloodshot, the Local Crypto Tracker can offer more accurate and timely cryptocurrency price updates for local markets. This will improve user experience and provide valuable insights into market trends.
 
 See `learning/LATEST.json` and `public/insights.json`.
 

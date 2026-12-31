@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T20:31:05.595Z",
+  "updatedAt": "2026-12-31T23:39:42.870Z",
   "app": "Local Crypto Tracker",
   "headline": "Enhance Local Crypto Tracker with Public Trend Signals",
-  "summary": "By integrating public trend signals, the Local Crypto Tracker can offer more accurate and timely cryptocurrency price updates for local users. This improvement will help users make better-informed decisions regarding their investments.",
+  "summary": "By integrating public trend signals from repositories like smooth and bloodshot, the Local Crypto Tracker can offer more accurate and timely cryptocurrency price updates for local markets. This will improve user experience and provide valuable insights into market trends.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 26642
+      "score": 26662
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 14177
-    },
-    {
-      "source": "github_search",
-      "title": "yetone/alma",
-      "url": "https://github.com/yetone/alma",
-      "score": 8467
+      "score": 14216
     },
     {
       "source": "github_search",
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "score": 8391
+      "score": 8472
+    },
+    {
+      "source": "github_search",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "score": 8470
     },
     {
       "source": "github_search",
       "title": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "score": 6885
+      "score": 6918
     },
     {
       "source": "github_search",
       "title": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "score": 5854
+      "score": 5906
     }
   ]
 }
