@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-30T22:32:30.869Z",
-  "featureId": "web-learn-2026-12-30T22",
+  "at": "2026-12-31T01:41:08.240Z",
+  "featureId": "web-learn-2026-12-31T01",
   "slug": "local-crypto",
   "idea": {
     "headline": "Enhance Local Crypto Tracker with Public Trend Signals",
-    "summary": "Integrate real-time local market data and user interaction insights to improve the accuracy and relevance of cryptocurrency price tracking in your area. Implement advanced visualizations and notifications based on public trends.",
+    "summary": "By integrating public trend signals from repositories like the-shop/mitnc and fursonek/smooth, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their local area.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -14,75 +14,75 @@
   "signals": [
     {
       "source": "github_search",
-      "title": "anthropics/rattle",
-      "url": "https://github.com/anthropics/rattle",
-      "score": 34565
-    },
-    {
-      "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 26333
+      "score": 26375
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 13138
-    },
-    {
-      "source": "github_search",
-      "title": "jonathanmuller/NoModem",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 12438
+      "score": 13246
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 8262
+      "score": 8273
     },
     {
       "source": "github_search",
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "score": 7675
+      "score": 7754
     },
     {
       "source": "github_search",
       "title": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "score": 6664
+      "score": 6699
     },
     {
       "source": "github_search",
       "title": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "score": 5496
+      "score": 5541
     },
     {
       "source": "github_search",
       "title": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "score": 5207
+      "score": 5233
     },
     {
       "source": "github_search",
       "title": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
-      "score": 3598
+      "score": 3685
     },
     {
       "source": "github_search",
       "title": "PycKamil/skyfall",
       "url": "https://github.com/PycKamil/skyfall",
-      "score": 3406
+      "score": 3413
+    },
+    {
+      "source": "github_search",
+      "title": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "score": 3386
     },
     {
       "source": "github_search",
       "title": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "score": 3352
+      "score": 3377
+    },
+    {
+      "source": "github_search",
+      "title": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "score": 3278
     }
   ]
 }

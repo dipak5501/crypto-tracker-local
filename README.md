@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Crypto Tracker with Public Trend Signals
 
-Integrate real-time local market data and user interaction insights to improve the accuracy and relevance of cryptocurrency price tracking in your area. Implement advanced visualizations and notifications based on public trends.
+By integrating public trend signals from repositories like the-shop/mitnc and fursonek/smooth, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their local area.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
