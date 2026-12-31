@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-31T14:15:22.718Z",
+  "featureId": "web-learn-2026-12-31T14",
+  "slug": "local-crypto",
+  "idea": {
+    "headline": "Enhance Local Crypto Tracker with Public Trend Signals",
+    "summary": "Integrate real-time data visualization and predictive analytics to improve user experience, allowing users to better understand local cryptocurrency trends. Implement a notification system for price alerts based on user-defined thresholds.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 26573
+    },
+    {
+      "source": "github_search",
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "score": 13937
+    },
+    {
+      "source": "github_search",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "score": 8423
+    },
+    {
+      "source": "github_search",
+      "title": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "score": 8148
+    },
+    {
+      "source": "github_search",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "score": 6836
+    },
+    {
+      "source": "github_search",
+      "title": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "score": 5757
+    },
+    {
+      "source": "github_search",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "score": 5375
+    },
+    {
+      "source": "github_search",
+      "title": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "score": 4158
+    },
+    {
+      "source": "github_search",
+      "title": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "score": 3946
+    },
+    {
+      "source": "github_search",
+      "title": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "score": 3523
+    },
+    {
+      "source": "github_search",
+      "title": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "score": 3499
+    },
+    {
+      "source": "github_search",
+      "title": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "score": 3432
+    }
+  ]
+}
