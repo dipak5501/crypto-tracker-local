@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Crypto Tracker with Public Trend Signals
+**Latest:** Enhance Local Crypto Tracker with Modern UI/UX
 
-Integrate real-time data visualization and predictive analytics to improve user experience, allowing users to better understand local cryptocurrency trends. Implement a notification system for price alerts based on user-defined thresholds.
+To improve the user experience and modernize the look, integrate smooth scrolling animations from 'fursonek/smooth' and implement a clean, intuitive interface using '21ar/open-ui'. Additionally, optimize data visualization techniques to better represent trends with 'anomalyco/bloodshot'.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
