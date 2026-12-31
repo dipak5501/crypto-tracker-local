@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-31T07:57:53.511Z",
-  "featureId": "web-learn-2026-12-31T07",
+  "at": "2026-12-31T11:06:28.801Z",
+  "featureId": "web-learn-2026-12-31T11",
   "slug": "local-crypto",
   "idea": {
-    "headline": "Enhance Local Crypto Tracker with Trend Analysis",
-    "summary": "By integrating public trend signals, the Local Crypto Tracker can provide users with more accurate and timely cryptocurrency price movements. This will help users make better investment decisions based on local market trends.",
+    "headline": "Enhance Local Crypto Tracker with Public Trend Signals",
+    "summary": "By integrating public trend signals, the Local Crypto Tracker can provide more accurate and timely cryptocurrency price updates for users in their local area. This improvement will help users make better investment decisions based on real-time data.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,55 +16,55 @@
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 26492
+      "score": 26537
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 13600
+      "score": 13792
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 8367
+      "score": 8398
     },
     {
       "source": "github_search",
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "score": 7945
+      "score": 8041
     },
     {
       "source": "github_search",
       "title": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "score": 6767
+      "score": 6806
     },
     {
       "source": "github_search",
       "title": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "score": 5661
+      "score": 5716
     },
     {
       "source": "github_search",
       "title": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "score": 5327
+      "score": 5354
     },
     {
       "source": "github_search",
       "title": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
-      "score": 3964
+      "score": 4071
     },
     {
       "source": "github_search",
       "title": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
-      "score": 3645
+      "score": 3797
     },
     {
       "source": "github_search",
@@ -76,13 +76,13 @@
       "source": "github_search",
       "title": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "score": 3452
+      "score": 3483
     },
     {
       "source": "github_search",
       "title": "PycKamil/skyfall",
       "url": "https://github.com/PycKamil/skyfall",
-      "score": 3420
+      "score": 3429
     }
   ]
 }
