@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Crypto Tracker with Public Trend Signals
+**Latest:** Enhance Local Crypto Tracker with Modern UI/UX
 
-By integrating public trend signals from repositories like smooth and bloodshot, the Local Crypto Tracker can offer more accurate and timely cryptocurrency price updates for local markets. This will improve user experience and provide valuable insights into market trends.
+Integrate smooth scrolling and animation techniques from the 'smooth' project to improve user experience. Implement real-time data updates using WebSocket technology inspired by 'yetone/alma'. Utilize lightweight UI frameworks like 'open-ui' for a faster, more responsive app.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
