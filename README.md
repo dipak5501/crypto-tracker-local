@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Crypto Tracker with Smooth Transitions
+**Latest:** Enhance Local Crypto Tracker with Modern UI/UX
 
-Integrate smooth transition animations to improve user experience, and utilize real-time data updates from Bloodshot for more accurate tracking.
+Integrate smooth animations and transitions from the fursonek/smooth library to improve user experience. Use anomalyco/bloodshot for dynamic visual effects, making trends more noticeable. Implement context-dot-dev/blood-browser for better data fetching and handling.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
