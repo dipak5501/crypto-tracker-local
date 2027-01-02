@@ -1,0 +1,88 @@
+{
+  "at": "2027-01-02T00:45:50.227Z",
+  "featureId": "web-learn-2027-01-02T00",
+  "slug": "local-crypto",
+  "idea": {
+    "headline": "Enhance Local Crypto Tracker with Modern UI/UX",
+    "summary": "To improve user experience and visual appeal, integrate smooth animations from fursonek/smooth. Implement real-time data updates using context-dot-dev/blood-browser for more accurate tracking. Lastly, optimize the app's performance with zhinea/tinydroid to ensure a seamless user experience.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "score": 15390
+    },
+    {
+      "source": "github_search",
+      "title": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "score": 9138
+    },
+    {
+      "source": "github_search",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "score": 8604
+    },
+    {
+      "source": "github_search",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "score": 7100
+    },
+    {
+      "source": "github_search",
+      "title": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "score": 6369
+    },
+    {
+      "source": "github_search",
+      "title": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "score": 5344
+    },
+    {
+      "source": "github_search",
+      "title": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "score": 5274
+    },
+    {
+      "source": "github_search",
+      "title": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "score": 5231
+    },
+    {
+      "source": "github_search",
+      "title": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "score": 3638
+    },
+    {
+      "source": "github_search",
+      "title": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "score": 3636
+    },
+    {
+      "source": "github_search",
+      "title": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "score": 3145
+    },
+    {
+      "source": "github_search",
+      "title": "mino-minomushi/NatuPy",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "score": 2498
+    }
+  ]
+}
