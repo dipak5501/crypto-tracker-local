@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Crypto Tracker with Smooth Transitions
+**Latest:** Enhance Local Crypto Tracker with Smooth Animations and Real-Time Data
 
-To improve the user experience of local-crypto, implement smooth transitions for better visual feedback and a more engaging interface. Integrate real-time data updates to reflect current market trends accurately. Add customizable alerts based on price changes to help users stay informed.
+To improve the user experience of Local Crypto Tracker, integrate smooth animations for a more engaging interface, implement real-time data updates to reflect current market trends, and add interactive charts to visualize price movements.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
